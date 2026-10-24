@@ -1,3 +1,5 @@
+> **Archived 2026-10-24.** Vahlok runs upstream houseCARL releases: https://github.com/Avick3110/houseCARL
+
 # houseCARL
 
 **Comprehensive, data-layer access to your Skyrim Special Edition load order — in plain English, through Claude or Codex.**
